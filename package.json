@@ -1,0 +1,19 @@
+{
+  "name": "bro-quiz",
+  "version": "1.0.0",
+  "private": true,
+  "description": "过命 · 兄弟默契：双人实时答题与互猜默契度",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js",
+    "test": "node test/room.test.js",
+    "bank": "node tools/build-bank.js"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {
+    "ws": "^8.18.0"
+  }
+}
